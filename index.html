@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>project</title>
+</head>
+<body>
+    <section class="header">
+        <div class="overlay">
+            <p>Lorem ipsum dolor sit amet.</p>
+            <a href="#">Show More</a>
+        </div>
+    </section>
+    <section class="affooter">
+        <div>
+            <h1>Lorem, ipsum dolor.</h1>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolore numquam quis, similique quaerat doloremque voluptates sunt asperiores inventore adipisci corporis exercitationem ab iure laboriosam nam ut natus. Eum explicabo quis et autem inventore ex consequatur aliquid rem omnis, numquam hic provident temporibus accusantium neque ipsam delectus! Quos et accusamus exercitationem?</p>
+        </div>
+        <img src="./imgs-20260804T231650Z-1-001/imgs/pexels-anna-nekrashevich-8532638.jpg" alt="">
+    </section>
+</body>
+</html>
+<style>
+    *{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+:root{
+    --mainColor:rgb(33, 94, 97);
+    --secondColor:rgb(255, 158, 32);
+    --hoverColor:rgb(244, 242, 242);
+}
+
+.header{
+    width: 100%;
+    height: 100vh;
+    background-image: url('./imgs-20260804T231650Z-1-001/imgs/pexels-anna-nekrashevich-8532616.jpg');
+    background-size: cover;
+    background-position: center;
+}
+.header .overlay{
+    width: 100%;
+    height: 100vh;
+    background-color: rgba(132, 94, 50, 0.215);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+.header .overlay p{
+    font-size: 60px;
+    font-weight: bold;
+    color: var(--secondColor);
+    margin-bottom: 30px;
+}
+.header .overlay a{
+    text-decoration: none;
+    color: var(--secondColor);
+    background-color: var(--mainColor);
+    padding: 15px 20px;
+    font-size: 30px;
+    border-radius: 0 30px;
+    transition: all 2s ;
+}
+.header .overlay a:hover{
+    scale: 1.2;
+    background-color: var(--hoverColor);
+    color: var(--mainColor);
+}
+@media screen and (max-width:760px) {
+    .header .overlay p{
+        font-size: 37px;
+}
+}
+@media screen and (max-width:480px) {
+    .header .overlay p{
+        font-size: 25px;
+}
+.header .overlay a{
+    font-size: 22px;
+}
+}
+.affooter{
+display: flex;
+background-color: antiquewhite;
+height: 400px;
+width: 100%;
+padding: 15px;
+gap: 60px;
+align-items: center;
+line-height: 1.7;
+justify-content: center;
+font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+img{
+    height: 170px;
+    width: 300px;
+    border-radius: 0 30px;
+    padding-left: 15px;
+    object-fit: cover;
+}
+.affooter div h1{
+    flex: 1;
+}
+.affooter p{
+    width: 700px;
+}@media screen and (max-width:768px){
+
+    .affooter{
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        height: auto;
+        padding: 30px;
+    }
+
+    .affooter div{
+        width: 100%;
+    }
+
+    .affooter img{
+        width: 250px;
+        height: 200px;
+        margin-top: 20px;
+    }
+
+}
+@media screen and (min-width:769px) and (max-width:1024px){
+
+    .affooter{
+        padding:30px;
+        gap:30px;
+    }
+
+    .affooter img{
+        width:280px;
+        height:220px;
+    }
+
+}
+</style>
